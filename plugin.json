@@ -1,6 +1,6 @@
 {
   "name": "ai-crm",
-  "displayName": "AI CRM - Theo dõi khách hàng và lịch chăm sóc",
+  "displayName": "AI CRM - Track customer pipelines and follow-up schedules | Theo dõi khách hàng và lịch chăm sóc",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-crm",
   "homepage": "https://github.com/vbc-official/ai-crm",
-  "description": "Theo dõi khách hàng và lịch chăm sóc. Dành cho Doanh nghiệp bán hàng.",
+  "description": "Track customer pipelines and follow-up schedules. Theo dõi khách hàng và lịch chăm sóc. Target: Sales Teams / Doanh nghiệp bán hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi cần xây dựng hoặc rà soát bảng theo dõi pipeline bán hàng theo các giai đoạn Lead -> Qualified -> Proposal -> Negotiation -> Won/Lost",

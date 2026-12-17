@@ -14,6 +14,8 @@ metadata:
 
 # AI CRM - Theo dõi khách hàng & Lịch chăm sóc
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill chuẩn hóa quy trình quản trị quan hệ khách hàng (CRM) cho đội ngũ kinh doanh B2B và B2C tại Việt Nam: từ phân loại phễu bán hàng, chấm điểm RFM, thiết lập nhịp độ chăm sóc đa kênh đến phát hiện sớm nguy cơ rời bỏ (churn).
 
 ## Khi nào kích hoạt (When to Use)
