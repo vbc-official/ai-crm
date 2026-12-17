@@ -1,6 +1,6 @@
-# AI CRM (`AI-49`)
+# AI CRM
 
-> **Theo dõi khách hàng và lịch chăm sóc.** — Dành cho **Doanh nghiệp bán hàng** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, Business, Automation`
+> **Theo dõi khách hàng và lịch chăm sóc.** - Dành cho **Doanh nghiệp bán hàng** | Phân nhóm: **Có thể thu phí** | Danh mục: `New Skills, Business, Automation`
 
 Theo dõi khách hàng và lịch chăm sóc.
 
@@ -16,17 +16,17 @@ Theo dõi khách hàng và lịch chăm sóc.
 
 ## Quy trình thực hiện (Workflow)
 
-1. Ánh xạ toàn bộ lead/cơ hội hiện có vào 5 giai đoạn chuẩn:
-2. Gán SLA phản hồi tối đa cho từng giai đoạn:
-3. Chấm điểm từ 1–5 cho 3 chỉ số:
-4. Gom nhóm thành 5 phân khúc hành động:
-5. **Ngày 1**: Xác nhận đã nhận yêu cầu/báo giá qua Zalo + gửi tóm tắt giá trị cốt lõi qua Email.
-6. **Ngày 3**: Gửi case study / phản hồi khách hàng cùng ngành + câu hỏi mở gỡ vướng mắc.
+1. Chuẩn hóa Pipeline & Định nghĩa tiêu chí chuyển giai đoạn
+2. Phân khúc khách hàng theo mô hình RFM
+3. Thiết kế lịch Follow-up đa kênh (Ngày 1 - 3 - 7 - 14 - 30)
+4. Thiết lập bộ kích hoạt rủi ro rời bỏ (Churn Risk Triggers)
+5. Soạn thảo kịch bản Zalo / Email / Call cá nhân hóa
+6. Đo lường hiệu quả & Tối ưu nhịp chăm sóc hàng tuần
 
 ## Tài liệu bên trong
 
-- [skills/ai-crm/SKILL.md](./skills/ai-crm/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-crm/references/templates.md](./skills/ai-crm/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-crm/SKILL.md](./skills/ai-crm/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-crm/references/templates.md](./skills/ai-crm/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -48,5 +48,5 @@ Chép thư mục `skills/ai-crm/` vào thư mục skills tương ứng (`~/.gemi
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
