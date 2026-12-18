@@ -1,15 +1,7 @@
 ---
 name: ai-crm
-description: "Theo dõi khách hàng và lịch chăm sóc: quản lý pipeline B2B/B2C (Lead -> Qualified -> Proposal -> Negotiation -> Won/Lost), phân khúc RFM, lịch follow-up tự động (Ngày 1, 3, 7, 14, 30), cảnh báo rủi ro rời bỏ và mẫu kịch bản Zalo/Email/Call."
-metadata:
-  code: "AI-49"
-  title: "AI CRM"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Doanh nghiệp bán hàng"
-  menu_categories: ["New Skills", "Business", "Automation"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI CRM: Theo dõi khách hàng và lịch chăm sóc: quản lý pipeline B2B/B2C (Lead -> Qualified -> Proposal -> Negotiation -> Won/Lost), phân khúc RFM, lịch follow-up tự động (Ngày 1, 3, 7, 14, 30), cảnh báo rủi ro rời bỏ và mẫu kịch bản Zalo/Email/Call.
 ---
 
 # AI CRM - Theo dõi khách hàng & Lịch chăm sóc

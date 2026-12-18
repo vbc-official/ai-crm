@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-crm",
-  "homepage": "https://github.com/vbc-official/ai-crm",
+  "homepage": "https://github.com/vbc-official",
   "description": "Track customer pipelines and follow-up schedules. Theo dõi khách hàng và lịch chăm sóc. Target: Sales Teams / Doanh nghiệp bán hàng.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
