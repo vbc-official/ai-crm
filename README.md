@@ -57,6 +57,14 @@ Copy `skills/ai-crm/` into `~/.gemini/config/skills/`, `~/.claude/skills/`, or `
 - *"Khi cần phân khúc tệp khách hàng hiện tại theo mô hình RFM (Recency, Frequency, Monetary) để ưu tiên ngân sách và nhân lực chăm sóc"*
 - *"Khi cần thiết lập lịch follow-up tự động theo mốc thời gian (Ngày 1, 3, 7, 14, 30) sau báo giá, dùng thử hoặc mua hàng"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Track customer pipelines and follow-up schedules
+- **Target Audience:** Sales Teams
+- **Operating Manual:** See [skills/ai-crm/SKILL.md](./skills/ai-crm/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-crm to track customer pipelines and follow-up schedules."*
+
 ---
 
 ## License / Giấy phép

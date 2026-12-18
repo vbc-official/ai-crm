@@ -1,7 +1,7 @@
 ---
 name: ai-crm
 description: >-
-  Use when applying AI CRM: Theo dõi khách hàng và lịch chăm sóc: quản lý pipeline B2B/B2C (Lead -> Qualified -> Proposal -> Negotiation -> Won/Lost), phân khúc RFM, lịch follow-up tự động (Ngày 1, 3, 7, 14, 30), cảnh báo rủi ro rời bỏ và mẫu kịch bản Zalo/Email/Call.
+  Use when you need to track customer pipelines and follow-up schedules | Kích hoạt khi cần theo dõi khách hàng và lịch chăm sóc.
 ---
 
 # AI CRM - Theo dõi khách hàng & Lịch chăm sóc
